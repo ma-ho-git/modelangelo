@@ -1,0 +1,175 @@
+body {
+	margin:0px 0px 0px 0px;
+	background-color:#ffffff;
+	font-family: Helvetica, Arial, Geneva, sans-serif;
+}
+
+a {
+	color:#258;
+}
+a img {
+	border:none;
+}
+a:hover {
+	text-decoration:none;
+}
+
+ul {
+	margin:0px;
+	margin-left:-15px;
+}
+
+#header {
+	text-align:left;
+}
+
+#content {
+	padding: 5px 5px 5px 5px;
+}
+
+#footer {
+	text-align:left;
+	width:100%;
+	position:fixed;
+	bottom:0px;
+}
+
+#metaInformation {
+}
+
+#modelDiagram {
+	border:1px solid #2198bf;
+	display:block;
+}
+
+.navbar {
+	background-color:#def;
+	border:1px solid #2198bf;
+	padding-left: 5px;
+}
+
+.tablesWrapper {
+}
+
+.tablesWrapper table {
+	display:inline-block;
+	vertical-align:top;
+	margin:10px 30px 10px 0px;
+}
+
+table.table {
+	border-collapse:collapse;
+	text-align:left;
+}
+
+.table caption {
+	color:#2198bf;
+}
+
+.table td {
+	color:#1080a0;
+	padding:5px;
+	border:1px solid #bbb;
+}
+
+.table th, .table thead td {
+	color:#1080a0;
+	padding:5px;
+	border:1px solid #2198bf;
+	border-bottom:3px solid #2198bf;
+}
+
+.table tr:nth-child(even) {
+	background-color:#fafaff;
+}
+
+.table thead th:hover {
+	background-color:#acd;
+}
+
+.table tbody tr:hover td {
+	background-color:#e5e5ff;
+}
+
+.table tfoot td {
+	color:#2198bf;
+	border-top:2px solid #2198bf;
+}
+
+.center {
+	text-align:center;
+}
+
+.left {
+	text-align:left;
+}
+
+.right {
+	text-align:right;
+}
+
+.authorText {
+	font-weight:bold;
+}
+.author {
+}
+
+.versionText {
+	font-weight:bold;
+}
+.version {
+}
+
+.statisticsText {
+	font-weight:bold;
+}
+.statistics {
+}
+
+.dateText{
+	font-weight:bold;
+}
+.date {
+}
+
+.urlText{
+	font-weight:bold;
+}
+.url {
+}
+
+.metaModelText {
+	font-weight:bold;
+}
+.metaModel {
+}
+
+.descriptionText {
+	font-weight:bold;
+	display:block;
+}
+.description {
+}
+
+table.tablesorter thead tr th.headerSortUp {
+    background-image:url(../img/asc.gif);
+    background-color:#ccccff;
+}
+
+table.tablesorter thead tr th.headerSortDown {
+    background-image:url(../img/desc.gif);
+    background-color:#ccccff;
+}
+
+table.tablesorter thead tr .header {
+    background-image:url(../img/bg.gif);
+    cursor:pointer;
+    font-weight:bold;
+    background-repeat:no-repeat;
+    background-position:center right;
+    padding-right:20px;
+}
+
+th.number, td.number {
+	text-align:right;
+}

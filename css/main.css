@@ -1,0 +1,47 @@
+/* Hide JavaScript input elements for browsers with deactivated JavaScript. */
+.js, .cookie {
+	display:none;
+}
+
+.unused {
+	font-style:italic;
+}
+
+.print {
+	display:none;
+}
+
+.noPrint {
+	display:inline;
+}
+
+.table th, .table thead td {
+	text-align:center;
+	font-weight:bold;
+}
+
+.navigation {
+	z-index:99;
+	position:fixed;
+	top:0px;
+	left:50%;
+	margin-left:-46px;
+	padding:2px;
+	border:1px solid #000;
+	border-top:none;
+	background:#fff;
+}
+
+#content {
+	padding-top:36px!important;
+}
+
+.navbar {
+	display:none;
+}
+
+.parallel {
+	display:inline-block;
+	vertical-align:top;
+	margin:10px 15px 10px 15px;
+}

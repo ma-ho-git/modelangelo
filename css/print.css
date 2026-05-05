@@ -1,0 +1,137 @@
+.print {
+	display:inline!important;
+}
+
+.noPrint {
+	display:none!important;
+}
+
+.js {
+	visibility:hidden!important;
+}
+
+a {
+	text-decoration:none;
+}
+
+body {
+	background-color:#fff;
+	color:#000;
+}
+
+a {
+	color:#000;
+}
+a img {
+}
+
+ul {
+}
+
+#header {
+}
+
+#content {
+	padding:0px;
+}
+
+#footer {
+}
+
+#modelDiagram {
+	border:none!important;
+}
+
+.navbar {
+	display:none!important;
+}
+
+#metaInformation {
+}
+
+.tablesWrapper {
+}
+
+.tablesWrapper table {
+}
+
+table.table {
+	border-collapse:collapse;
+	text-align:left;
+	color:#000;
+}
+
+.table caption {
+	color:#000;
+}
+
+.table th, .table td {
+	padding:5px;
+	border:1px solid #000;
+	color:#000;
+}
+
+.table th, .table thead td {
+	text-align:center;
+	border:1px solid #000;
+	color:#000;
+}
+
+.table tbody td {
+}
+
+.table tfoot td {
+	border:1px solid #000;
+	color:#000;
+}
+
+.authorText {
+}
+.author {
+}
+
+.versionText {
+}
+.version {
+}
+
+.statisticsText {
+}
+.statistics {
+}
+
+.dateText{
+}
+.date {
+}
+
+.urlText{
+}
+.url {
+}
+
+.metaModelText {
+}
+.metaModel {
+}
+
+.descriptionText {
+}
+.description {
+}
+
+table.tablesorter thead tr th.headerSortUp {
+    background-image:none;
+}
+
+table.tablesorter thead tr th.headerSortDown {
+    background-image:none;
+}
+
+table.tablesorter thead tr .header {
+    background-image:none;
+    font-weight:bold;
+}
+
+th.number, td.number {
+}
